@@ -1,0 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
+export function Footer() {
+  return <footer className="site-footer"><div className="container footer-main"><a className="brand footer-brand" href="#inicio"><span className="brand-mark">T<span>i</span></span><span className="brand-name">TIBURGER<small>BURGER HOUSE</small></span></a><p>Hambúrguer artesanal.<br/>Feito com paixão, servido com orgulho.</p><div className="footer-links"><a href="#sobre">Nossa história</a><a href="#cardapio">Cardápio</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></div><a className="back-top" href="#inicio">Voltar ao topo ↑</a></div><div className="container footer-bottom"><span>© {new Date().getFullYear()} TiBurger. Todos os direitos reservados.</span><span>Feito com <b>♥</b> para quem ama burger.</span><a href="https://instagram.com/SEU_INSTAGRAM" target="_blank" rel="noreferrer">Instagram <ArrowUpRight size={13}/></a></div></footer>;
+}
